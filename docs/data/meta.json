@@ -1,19 +1,19 @@
 {
-  "genere": "2026-12-08T19:17:53Z",
+  "genere": "2026-12-09T21:57:03Z",
   "sources": {
     "fontaines": {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "points": 1326,
-      "maj": "2026-12-08",
+      "maj": "2026-12-09",
       "etat": "carte Eau de Paris",
       "nouvelles": 3
     },
     "gpso": {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "points": 66
     },
     "osm": {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "points": 587,
       "avant_dedoublonnage": 1532
     }
