@@ -1,10 +1,10 @@
 {
-  "genere": "2026-12-16T02:44:58Z",
+  "genere": "2026-12-16T17:46:14Z",
   "sources": {
     "fontaines": {
       "date": "2026-12-16",
       "points": 1326,
-      "maj": "2026-12-15",
+      "maj": "2026-12-16",
       "etat": "carte Eau de Paris",
       "nouvelles": 3
     },
@@ -14,9 +14,9 @@
     },
     "osm": {
       "date": "2026-12-16",
-      "points": 587,
-      "avant_dedoublonnage": 1532
+      "points": 586,
+      "avant_dedoublonnage": 1531
     }
   },
-  "total": 1979
+  "total": 1978
 }
